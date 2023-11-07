@@ -43,4 +43,4 @@ Für folgende Kategorien sollen definierte Filter im Deeplinking berücksichtigt
 
 Ohne Kategorie:
 
-- https://www.coop.ch/de/weine/alle-weine/
+- https://www.coop.ch/de/

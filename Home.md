@@ -42,3 +42,6 @@ Für folgende Kategorien sollen definierte Filter im Deeplinking berücksichtigt
 - https://www.coop.ch/de/weine/alle-weine/c/m_2511
 - https://www.coop.ch/de/weine/alle-weine/c/m_0225
 
+Ohne Kategorie:
+
+- https://www.coop.ch/de/weine/alle-weine/

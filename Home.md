@@ -33,14 +33,14 @@ Für folgende Kategorien sollen definierte Filter im Deeplinking berücksichtigt
 - https://www.coop.ch/de/weine/alle-weine/c/m_9318
 - https://www.coop.ch/de/weine/alle-weine/c/m_9401
 - https://www.coop.ch/de/weine/alle-weine/c/m_9402
-- https://www.coop.ch/de/weine/alle-weine/c/m_9403
-- https://www.coop.ch/de/weine/alle-weine/c/m_1062
-- https://www.coop.ch/de/weine/alle-weine/c/m_1011
-- https://www.coop.ch/de/weine/alle-weine/c/m_0227
-- https://www.coop.ch/de/weine/alle-weine/c/m_0222
-- https://www.coop.ch/de/weine/alle-weine/c/m_2508
-- https://www.coop.ch/de/weine/alle-weine/c/m_2511
-- https://www.coop.ch/de/weine/alle-weine/c/m_0225
+- https://www.coop.ch/de/weine/alle-weine/c/m_9403 => 
+- https://www.coop.ch/de/c/m_1062 => Online Gratis Produkte
+- https://www.coop.ch/de/weine/alle-weine/c/m_1011 => Wochenaktionen
+- https://www.coop.ch/de/weine/alle-weine/c/m_0227 => Mondovino Club
+- https://www.coop.ch/de/weine/alle-weine/c/m_0222 => alle Weine
+- https://www.coop.ch/de/weine/alle-weine/c/m_2508 => alle Weine
+- https://www.coop.ch/de/weine/alle-weine/c/m_2511 => Raritäten
+- https://www.coop.ch/de/weine/alle-weine/c/m_0225 => Mondovino Highlights
 
 Ohne Kategorie:
 

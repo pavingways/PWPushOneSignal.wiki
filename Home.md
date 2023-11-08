@@ -49,3 +49,5 @@ Ohne Kategorie:
 Andere Tests
 
 - https://www.coop.ch/apps/coop-app/gewinnspiel/WETTCOOP2311-D65DC917160B1EDE99EF0B983D840EF1?utm_source=redirects&utm_medium=https%3A%2F%2Fwww.coop.ch%2Fqr%2Fxmas_game&utm_campaign=redirecttool&qr=https://www.coop.ch/qr/xmas_game
+
+- https://www.coop.ch/qr/xmas_game

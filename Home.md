@@ -41,13 +41,21 @@ Für folgende Kategorien sollen definierte Filter im Deeplinking berücksichtigt
 - https://www.coop.ch/de/c/m_2511 => Weine: Spezialitäten: Raritäten
 - https://www.coop.ch/de/c/m_0225 => Weine: Spezialitäten: Mondovino Highlights
 
+Mit Parametern:
+
+- https://www.coop.ch/apps/coop-app/c/m_1062?q=availableOnline:false&sort=price-desc
+- https://www.coop.ch/apps/coop-app/c/m_1011?q=availableOnline:false&sort=basePrice-desc
+- https://www.coop.ch/apps/coop-app/c/m_2511?q=wineCountryFacet:WINE_ORIGIN_COUNTRY_05&sort=basePrice-desc
+- https://www.coop.ch/apps/coop-app/c/m_0225?q=wineCountryFacet:WINE_ORIGIN_COUNTRY_05&sort=basePrice-desc
+- https://www.coop.ch/de/weine/alle-weine/c/m_2508?q=%3Arelevance%3AspecialOfferFacet%3Atrue%3AwineMakerFacet%3ADomaines%2BBarons%2Bde%2BRothschild&page=1&utm_source=wein&utm_medium=owned&utm_campaign=kw45_wein_nl-691090&utm_content=kw45-coop-wein-rothschild-banner-desktop-d
+
 Ohne Kategorie:
 
 - https://www.coop.ch/de/
-
 
 Andere Tests
 
 - https://www.coop.ch/apps/coop-app/gewinnspiel/WETTCOOP2311-D65DC917160B1EDE99EF0B983D840EF1?utm_source=redirects&utm_medium=https%3A%2F%2Fwww.coop.ch%2Fqr%2Fxmas_game&utm_campaign=redirecttool&qr=https://www.coop.ch/qr/xmas_game
 
 - https://www.coop.ch/qr/xmas_game
+

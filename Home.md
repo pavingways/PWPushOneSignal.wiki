@@ -1,5 +1,6 @@
 IAB-Links:
-https://www.coop.ch/apps/coop-app/iab/?url=https://www.coop.ch
+
+https://www.coop.ch/de/aktionen/aktuelle-trophy/trophy/{praemien}.html
 
 
 

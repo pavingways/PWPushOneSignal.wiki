@@ -1,4 +1,7 @@
 IAB-Links:
+https://www.coop.ch/apps/coop-app/iab/?url=https://www.coop.ch
+
+
 
 Das ist der Case, den wir für eine VRE abdecken wollten.
 https://www.coop.ch/apps/coop-app/iab/https://epaper.coop.ch/index.php?catalog=Sonntagsverkauf_10-12-23-de

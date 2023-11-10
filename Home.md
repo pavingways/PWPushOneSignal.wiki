@@ -1,3 +1,14 @@
+IAB-Links:
+
+Das ist der Case, den wir für eine VRE abdecken wollten.
+https://www.coop.ch/apps/coop-app/iab/https://epaper.coop.ch/index.php?catalog=Sonntagsverkauf_10-12-23-de
+
+https://www.coop.ch/apps/coop-app/iab/https://www.coop.ch
+
+https://www.coop.ch/apps/coop-app/iab/https://www.coop.ch/de/zahlungsarten.html
+--> Das ist das Beispiel aus der Doku.
+
+
 Web-Deeplink mit Filter:
 
 https://www.coop.ch/de/weine/aktionen/c/SPECIAL_OFFERS_WINE?q=%3Arelevance%3AwineTypeFacet%3AWINE_TYPE_05%3AwineTypeFacet%3AWINE_TYPE_06&page=1
